@@ -110,16 +110,17 @@ lib/
 
 ---
 
-## 📄 Screenshots
+## 📱 Screenshots
 
 <p align="center">
-  <img src="screenshots/screenshots1.jpg" width="1080" />
-  <img src="screenshots/screenshots2.jpg" width="1080" />
-  <img src="screenshots/screenshots3.jpg" width="32%" />
+  <img src="screenshots/screenshots1.jpg" width="220" />
+  <img src="screenshots/screenshots2.jpg" width="220" />
+  <img src="screenshots/screenshots3.jpg" width="220" />
+  <img src="screenshots/screenshots4.jpg" width="220" />
 </p>
+
 <p align="center">
-  <img src="screenshots/screenshots4.jpg" width="32%" />
-  <img src="screenshots/screenshots5.jpg" width="32%" />
+  <img src="screenshots/screenshots5.jpg" width="220" />
 </p>
 ---
 ## 📄 Licence & Crédits
